@@ -6,7 +6,7 @@ requirements:
 
 init: virtualenv requirements
 
-build:
+build: build-cv
 	.virtualenv/bin/python src/make.py
 
 runserver:
@@ -17,3 +17,12 @@ build-cv:
 
 runserver-cv:
 	cd markdown-cv && jekyll serve
+
+CHROME ?= /Applications/Google Chrome.app/Contents/MacOS/Google Chrome
+
+pdf-cv: build-cv
+	"$(CHROME)" --headless --disable-gpu --no-pdf-header-footer \
+		--print-to-pdf="$(CURDIR)/docs/cv/cv.pdf" \
+		"file://$(CURDIR)/docs/cv/index.html"
+
+.PHONY: virtualenv requirements init build runserver build-cv runserver-cv pdf-cv

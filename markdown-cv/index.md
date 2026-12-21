@@ -6,7 +6,7 @@ title: Christian Bianciotto's CV
 Lead Software Engineer, interested in many things
 
 <div id="webaddress">
-  <a href="mail@ci8.it"><i class="fas fa-at"></i> mail@ci8.it</a> -
+  <a href="mailto:mail@ci8.it"><i class="fas fa-at"></i> mail@ci8.it</a> -
   <a href="https://ci8.it"><i class="fas fa-home"></i> ci8.it</a> -
   <a href="https://github.com/ciotto"><i class="fab fa-github"></i> ciotto</a> -
   <a href="https://www.linkedin.com/in/ci8/?locale=en_US"><i class="fab fa-linkedin"></i> Christian Bianciotto</a>
@@ -18,7 +18,7 @@ I'm a software developer since 2011. For three years, I worked on **mobile appli
 In 2014, I started working with **Python and Django**. Over the following years, I significantly expanded my backend development skills, eventually taking ownership of the design, development, and maintenance of the **Realisti.co** web application and its REST API. I focused heavily on code quality and reliability, achieving almost **100% test coverage** and setting up the **GitHub Actions CI pipeline**.
 Alongside backend development, I designed and maintained a **10-machine AWS infrastructure** using **Ansible**, and improved the deployment process by developing and maintaining a deployment script capable of performing **zero-downtime deployments**.
 In 2020, **Casavo acquired Realisti.co**, marking the beginning of my experience in a hypergrowth company. This allowed me to further develop my **DevOps, technical leadership, and product development skills**, while leading a team of six engineers in transforming an existing legacy codebase into a more **user-centric product**.
-In the following years, I continued working in **early-stage and fast-growing startups**, including **Otter Finance in 2024, Glaut in 2025, and Homepay**, where I currently work as a **Lead Software Engineer**.
+In the following years, I continued working in **early-stage and fast-growing startups**, including **Otter Finance in 2023, Glaut in 2024, and Homepay in 2025**, where I currently work as a **Lead Software Engineer**.
 Working in small, dynamic teams has allowed me to strengthen my ability to take **end-to-end ownership of technical challenges**, from backend architecture and product development to cloud infrastructure and production operations. I have progressively expanded my expertise in **AWS, Kubernetes, EKS, Helm, Terraform, and DevOps**, while continuing to work hands-on with **Python, Django, and Django REST Framework**.
 Today, my work sits at the intersection of **backend engineering, cloud infrastructure, DevOps, and technical leadership**, with a strong focus on building reliable, scalable, and maintainable products in fast-moving environments.
 
@@ -123,4 +123,4 @@ French: basic
 ## Other interests
 Space exploration, electronics, embedded systems, software security, climbing, motors, video games.
 
-<br/>Last updated: March 2023<br/><br/>
+<br/>Last updated: December 2026<br/><br/>
